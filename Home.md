@@ -1,1 +1,1 @@
-Welcome to the Doc_DCS_Lab wiki!
+[Установка STM32CubeMX OpenOCD Eclipse в Ubuntu]()
