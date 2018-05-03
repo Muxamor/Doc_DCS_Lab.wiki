@@ -65,5 +65,5 @@
 
 `sudo apt-get install lib32ncurses5`
 
-После этого запускаем `./STM32CubeMX` без установики либы lib32ncurses5 запускается только через `java -jar STM32CubeMX`\
-В запуствшейся облочки указываем папку репозитория для STM32CubeMX: `/opt/STMicroelectronics/STM32Cube/Repository`
+После этого запускаем `./STM32CubeMX` без установики либы lib32ncurses5 запускается только коммандой `java -jar STM32CubeMX`\
+В запуствшейся облочки указываем папку репозитория для STM32CubeMX: `/opt/STMicroelectronics/STM32Cube/Repository`.
