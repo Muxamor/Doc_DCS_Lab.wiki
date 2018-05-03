@@ -2,7 +2,7 @@
 
 **Установка Eclipse**
 ***
-Скачиваем последнюю версию Eclipse
+Скачиваем последнюю версию 
 переходим в /opt:
 
 `cd /opt`
@@ -11,6 +11,6 @@
 
 ` sudo tar xvzf ~/Downloads/eclipse-cpp-oxygen-2-linux-gtk-x86_64.tar.gz`
 
-уставновить права на eclipse
+уставновить права на eclipse:
 
 `sudo chmod -R 777 eclipse `
