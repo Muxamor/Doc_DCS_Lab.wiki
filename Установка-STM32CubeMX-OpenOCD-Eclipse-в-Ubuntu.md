@@ -135,7 +135,7 @@ C содержимым:
 `Windows→Preferences→Run/Debug→OpenOCD`
 
 И прописваем путь до OpenOCD как на рисунке (пут указывается согласно месту установки):\
-https://github.com/Muxamor/Doc_DCS_Lab/blob/master/Wiki_Image/OpenOCD%20path.png
+![](https://github.com/Muxamor/Doc_DCS_Lab/blob/master/Wiki_Image/OpenOCD%20path.png)
 
 Для отображения регистров микроконтроллера убедиться что уставнолен пакет: GNU ARM C/C++ Packs (Experimented). Произвести настройку данного пакета согл инструкция по ссылкам: [Link1](https://gnu-mcu-eclipse.github.io/debug/peripheral-registers/), [Link2](https://gnu-mcu-eclipse.github.io/eclipse/project/assign-device/), [Link3](https://gnu-mcu-eclipse.github.io/plugins/packs-manager/).
 
