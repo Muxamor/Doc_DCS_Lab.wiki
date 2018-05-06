@@ -68,7 +68,7 @@
 
 ## **Создание иконок для Eclipse и STM32CubeMX**
 Для eclipse создаем файл с именем: eclipse.desktop (или скачиваем готовый [eclipse.desktop](https://github.com/Muxamor/Doc_DCS_Lab/blob/master/eclipse.desktop)).\
-С содержимым:\
+С содержимым:
 
     [Desktop Entry]
     Name= Eclipse OXYGEN IDE for C/C++ Developres
