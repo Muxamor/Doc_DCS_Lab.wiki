@@ -122,3 +122,19 @@ C содержимым:
 
 -возможно -c "transport select hla_swd"  ничего не дает, нужно проверить!
 
+## **Установка плагинов в Eclipse**
+Запустить Eclipse и перейти в окно установки плагинов:\
+`Help-> Install New Software`
+
+Установливаем плагины как на картинках:
+Вставить картинки 2шт\
+
+Перезапускаем Eclipse.\
+Далее в Eclipse нужно указываем путь до OpenOCD для этого в Eclipse переходим:\
+`Windows→Preferences→Run/Debug→OpenOCD`
+
+И прописваем путь до OpenOCD как на рисунке (пут указывается согласно месту установки):\
+Втсавить рисунок\
+
+Для отображения регистров микроконтроллера убедиться что уставнолен пакет: GNU ARM C/C++ Packs (Experimented). Произвести настройку данного пакета согл инструкция по ссылкам: [Link1](https://gnu-mcu-eclipse.github.io/debug/peripheral-registers/), [Link2](https://gnu-mcu-eclipse.github.io/eclipse/project/assign-device/), [Link3](https://gnu-mcu-eclipse.github.io/plugins/packs-manager/).
+
