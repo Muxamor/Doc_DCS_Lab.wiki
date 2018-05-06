@@ -117,6 +117,8 @@ C содержимым:
 подключаем ST-Link и запускаем OpenOcd:
 `./openocd -f interface/stlink-v2.cfg -c "transport select hla_swd"  -f target/stm32f1x.cfg`
 
-или: 
-`./openocd -f interface/stlink-v2.cfg  -f target/stm32f1x.cfg возможно -c "transport select hla_swd"  ничего не дает, нужно проверить!`
+или:\ 
+`./openocd -f interface/stlink-v2.cfg  -f target/stm32f1x.cfg
+
+- возможно -c "transport select hla_swd"  ничего не дает, нужно проверить!`
 
