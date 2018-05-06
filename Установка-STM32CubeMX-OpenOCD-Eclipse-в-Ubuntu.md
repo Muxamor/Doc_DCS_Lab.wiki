@@ -111,14 +111,14 @@ C содержимым:
 Скаиваем не официальную версию и распоквываем в /opt:
 `sudo tar xzf ~/Downloads/gnu-mcu-eclipse-openocd-0.10.0-7-20180123-1217-centos64.tgz`
 
-устанавливаем права:
+устанавливаем права:\
 `chmod -R 777 /openocd`
 
-подключаем ST-Link и запускаем OpenOcd:
+подключаем ST-Link и запускаем OpenOCD:\
 `./openocd -f interface/stlink-v2.cfg -c "transport select hla_swd"  -f target/stm32f1x.cfg`
 
-или:\ 
-`./openocd -f interface/stlink-v2.cfg  -f target/stm32f1x.cfg
+или:\
+`./openocd -f interface/stlink-v2.cfg  -f target/stm32f1x.cfg`
 
-- возможно -c "transport select hla_swd"  ничего не дает, нужно проверить!`
+-возможно -c "transport select hla_swd"  ничего не дает, нужно проверить!
 
