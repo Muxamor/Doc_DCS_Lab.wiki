@@ -67,3 +67,39 @@
 
 После этого запускаем `./STM32CubeMX` без установики либы lib32ncurses5 запускается только коммандой `java -jar STM32CubeMX`\
 В запуствшейся облочки указываем папку репозитория для STM32CubeMX: `/opt/STMicroelectronics/STM32Cube/Repository`.
+
+## **Создание иконок для Eclipse и STM32CubeMX**
+Для eclipse создаем файл  с именме: eclipse.desktop (или скачиваем готовый [eclipse.desktop](https://github.com/Muxamor/Doc_DCS_Lab/blob/master/eclipse.desktop)).\
+С содержимым:\
+
+    [Desktop Entry]
+    Name= Eclipse OXYGEN IDE for C/C++ Developres
+    Comment=Eclipse OXYGEN IDE for C/C++ Developres
+    GenericName=Eclipse
+    Exec=/opt/eclipse/eclipse %F
+    Icon=/opt/eclipse/icon.xpm
+    Path=/opt/eclipse/
+    Terminal=false
+    StartupNotify=true
+    Type=Application
+    Categories=Development
+
+Для STM32CubeMX создаем файл с именем: STM32CubeMX.desktop (или скачиваем готовый [STM32CubeMX.desktop](https://github.com/Muxamor/Doc_DCS_Lab/blob/master/STM32CubeMX.desktop)).\
+C содержимым:\ 
+
+    [Desktop Entry]
+    Name= STM32CubeMX initialization code generator v4.24.0
+    Comment=STM32CubeMX initialization code generator v4.24.0
+    GenericName=STM32CubeMX
+    Exec=/opt/STMicroelectronics/STM32Cube/STM32CubeMX/STM32CubeMX %F
+    Icon=/opt/STMicroelectronics/STM32Cube/STM32CubeMX/help/STM32CubeMX.ico
+    Path=/opt/STMicroelectronics/STM32Cube/STM32CubeMX
+    Terminal=false
+    StartupNotify=true
+    Type=Application
+    Categories=Development
+
+Файлы копируются в:\
+`/usr/share/applications`
+
+Если не стоит  либа lib32ncurses5 то STM32CubeMX не будет запускаться!
