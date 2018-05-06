@@ -105,23 +105,18 @@ C содержимым:
 Если не стоит  либа lib32ncurses5 то STM32CubeMX не будет запускаться!
 
 ## **Установка OpenOCD**
-Скачиваем не официальный архив линк1  
-http://openocd.org/
-Желательно собрать свежую версию из исходников по инструкции на официальном сайте и прописать в путь. Но можно установить неофициальные бинарные пакеты. В Ubuntu sudo apt-get install openocd
+Скачиваем OpenOCD, [не официальная версия](https://github.com/gnu-mcu-eclipse/openocd/releases) и [официальный версия](http://openocd.org/). Рекомендуеться ставить не офиуиальную версию или собрать локально. В Ubuntu  модно посатвить через: 
+`sudo apt-get install openocd`
 
-распоквываем в /opt
-sudo tar xzf ~/Downloads/gnu-mcu-eclipse-openocd-0.10.0-7-20180123-1217-centos64.tgz
+Скаиваем не официальную версию и распоквываем в /opt:
+`sudo tar xzf ~/Downloads/gnu-mcu-eclipse-openocd-0.10.0-7-20180123-1217-centos64.tgz`
 
-устанавливаем права
-chmod -R 777 /openocd
+устанавливаем права:
+`chmod -R 777 /openocd`
 
-подключаем Stlink  и запускаем 
-./openocd -f interface/stlink-v2.cfg -c "transport select hla_swd"  -f target/stm32f1x.cfg
+подключаем ST-Link и запускаем OpenOcd:
+`./openocd -f interface/stlink-v2.cfg -c "transport select hla_swd"  -f target/stm32f1x.cfg`
 
-или просто 
-./openocd -f interface/stlink-v2.cfg  -f target/stm32f1x.cfg
-возможно -c "transport select hla_swd"  ничего не дает 
+или: 
+`./openocd -f interface/stlink-v2.cfg  -f target/stm32f1x.cfg возможно -c "transport select hla_swd"  ничего не дает, нужно проверить!`
 
-https://docs.particle.io/faq/particle-tools/jtag/core/--- полезно по OpenOCD
-
--f  interface/stlink-v2.cfg  -f  target/stm32f1x.cfg
