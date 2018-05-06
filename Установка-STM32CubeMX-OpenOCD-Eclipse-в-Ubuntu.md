@@ -85,7 +85,7 @@
     Categories=Development
 
 Для STM32CubeMX создаем файл с именем: STM32CubeMX.desktop (или скачиваем готовый [STM32CubeMX.desktop](https://github.com/Muxamor/Doc_DCS_Lab/blob/master/STM32CubeMX.desktop)).\
-C содержимым:\ 
+C содержимым: 
 
     [Desktop Entry]
     Name= STM32CubeMX initialization code generator v4.24.0
@@ -99,7 +99,7 @@ C содержимым:\
     Type=Application
     Categories=Development
 
-Файлы копируются в:\
+Файлы копируются в:
 `/usr/share/applications`
 
 Если не стоит  либа lib32ncurses5 то STM32CubeMX не будет запускаться!
