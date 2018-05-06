@@ -7,7 +7,7 @@
 Распаковываем Eclipse (подставив актуальное имя):\
 ` sudo tar xvzf ~/Downloads/eclipse-cpp-oxygen-2-linux-gtk-x86_64.tar.gz`
 
-Уставнавливаем права на Eclipse:\
+Устанавливаем права на Eclipse:\
 `sudo chmod -R 777 eclipse `
 
 
@@ -25,7 +25,7 @@
 
 ВОЗМОЖНО в некоторых случаях понадобиться прописать в переменную окружения PATH каталог bin, где находится файл gcc-arm-none-eabi.
 
-## **Устанвока STM32CubeMX**
+## **Установка STM32CubeMX**
 Переходим в каталог /opt и создаем директорию STMicroelectronics и STM32Cube:
 
     cd /opt
