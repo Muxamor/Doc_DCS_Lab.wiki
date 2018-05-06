@@ -1,26 +1,26 @@
 Инструкция описывает процедуру уставноки и первоначальной настройки пакетов STM32CubeMX, OpenOCD, Eclipse, необходимых для программирования микроконтроллеров семейства STM32 под Ubuntu.
 
 ## **Установка Eclipse**
-Скачиваем последнюю версию Eclipse и переходим в /opt:\
+Скачиваем последнюю версию Eclipse и переходим в /opt: \
 `cd /opt`
 
-Распаковываем Eclipse (подставив актуальное имя):\
+Распаковываем Eclipse (подставив актуальное имя): \
 ` sudo tar xvzf ~/Downloads/eclipse-cpp-oxygen-2-linux-gtk-x86_64.tar.gz`
 
-Устанавливаем права на Eclipse:\
+Устанавливаем права на Eclipse: \
 `sudo chmod -R 777 eclipse `
 
 
 ## **Компилятор gcc-arm-none-eabi**
 Скачиваем последнюю версию компилятора  [Link 1](https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads) или [Link2](https://launchpad.net/gcc-arm-embedded)  
 
-Переходим в /opt:\
+Переходим в /opt: \
 `cd /opt`
 
-Распаковываваем (подставив актуальное имя):\
+Распаковываваем (подставив актуальное имя): \
 `sudo tar xjf ~/Downloads/gcc-arm-none-eabi-7-2017-q4-major-linux.tar.bz2`
 
-Устанавливаем права:\
+Устанавливаем права: \
 `sudo chmod -R -w gcc-arm-none-eabi-7-2017-q4-major/`
 
 ВОЗМОЖНО в некоторых случаях понадобиться прописать в переменную окружения PATH каталог bin, где находится файл gcc-arm-none-eabi.
