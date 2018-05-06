@@ -99,7 +99,7 @@ C содержимым:
     Type=Application
     Categories=Development
 
-Файлы копируются в:
+Файлы копируются в:\
 `/usr/share/applications`
 
 Если не стоит  либа lib32ncurses5 то STM32CubeMX не будет запускаться!
