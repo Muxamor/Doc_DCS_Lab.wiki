@@ -1,0 +1,1 @@
+Для создания проекта на основе Makefile запускаем STM32CubeMX и создаем проект согласно [инструкции](https://github.com/Muxamor/Doc_DCS_Lab/blob/master/STM32CubeMX_Makefile_project.pdf).
