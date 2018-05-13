@@ -1,4 +1,4 @@
-Для создания проекта на основе Makefile запускаем STM32CubeMX и создаем проект согласно [инструкции](https://github.com/Muxamor/Doc_DCS_Lab/blob/master/STM32CubeMX_Makefile_project.pdf).\
+Для создания проекта на основе Makefile запускаем STM32CubeMX и создаем проект согласно [инструкции](https://github.com/Muxamor/Doc_DCS_Lab/blob/master/STM32CubeMX_Makefile_project.pdf).
 
 **Важно!** На 22.04.18 CubeMX создает make файл не корректно. Необходимо в make файле удалить дублирование путей к файлам проекта. Также при выборе билиоте LL  необходимо поправить ссылки так как иногда идут ссылки на HAL. [Показано где исправлять.](https://youtu.be/gl7F6UAdZJY?t=8m58s)\
 
