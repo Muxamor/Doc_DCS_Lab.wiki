@@ -112,6 +112,11 @@ C содержимым:
 Устанавливаем права:\
 `chmod -R 777 /openocd`
 
+Надо разрешить системе работать с ST-Link програматором. Для этого копируем файлы [49-stlinkv2.rules](https://github.com/Muxamor/Doc_DCS_Lab/blob/master/49-stlinkv2.rules) и [49-stlinkv2-1.rules](https://github.com/Muxamor/Doc_DCS_Lab/blob/master/49-stlinkv2-1.rules) в:\
+`/etc/udev/rules.d/` TrueSTUDIO выше упомянут
+
+и презапускаем систему. При установке TrueSTUDIO вышеупомянутые файлы добавятся автоматически.
+
 Подключаем ST-Link и запускаем OpenOCD:\
 `./openocd -f interface/stlink-v2.cfg -c "transport select hla_swd"  -f target/stm32f1x.cfg`
 
