@@ -73,9 +73,9 @@
 
 ![](https://github.com/Muxamor/Doc_DCS_Lab/blob/master/Wiki_Image/Setup%20OpenOCD%20%20Hardware%204.png)
 
-Подключаем ST-Link и запускаем процесс дебага в Eclipse.\
+Подключаем ST-Link и запускаем процесс дебага в Eclipse.
 
-Предпочтительней для оталки использовать GDB OpenOCD Debugging.\
+Предпочтительней для оталки использовать GDB OpenOCD Debugging.
 
 ## **Семихостинг**
 **Не пробовал!** Семхостинг выводит `printf("Some Debug Data\r\n")` в консоль OpenOCD с помощью JTAG, наличие `\r\n` в конце обязательно т.к. иначе данные где-то буферизуются и не выводятся на экран. Для этого в опции линкера в Make-файле надо добавить:\
