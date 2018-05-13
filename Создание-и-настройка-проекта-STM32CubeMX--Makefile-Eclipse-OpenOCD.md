@@ -84,7 +84,7 @@
 Для корректного вывода float в `printf/sprintf` добавить ключ:\
 `LDFLAGS += -u _printf_float`
 
-В `Initialization Commands` на вкладке `Startup` в параметрах конфигурации отладки `GDB OpenOCD Debugging` в Eclipse добавить:\
+В `Initialization Commands` на вкладке `Startup` в параметрах конфигурации отладки GDB OpenOCD Debugging в Eclipse добавить:\
 `monitor arm semihosting enable`
 
 
