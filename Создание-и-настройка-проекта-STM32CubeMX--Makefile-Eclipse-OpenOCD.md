@@ -88,3 +88,8 @@
 `monitor arm semihosting enable`
 
 
+## **Links**
+
+[Полезное 1](http://we.easyelectronics.ru/CADSoft/ubuntu-eclipse-code-sourcery-openocd-j-link-arm-ili-bystryy-start-dlya-somnevayuschihsya.html)
+[Полезное 2](http://we.easyelectronics.ru/vlbuel/ubuntu-pinboard-ii-stm32.html)
+[Полезное 3](http://we.easyelectronics.ru/STM32/stm32cubemx-start-code-eclipse-bystryy-start-otladka-v-eclipse-cherez-st-link-discovery.html)
