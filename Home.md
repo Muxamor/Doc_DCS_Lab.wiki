@@ -1,1 +1,3 @@
 [Инструкция по установки STM32CubeMX OpenOCD Eclipse в Ubuntu](https://github.com/Muxamor/Doc_DCS_Lab/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-STM32CubeMX-OpenOCD-Eclipse-%D0%B2-Ubuntu)
+
+[Инструкция по созданию и настройка проекта STM32CubeMX Makefile Eclipse OpenOCD](https://github.com/Muxamor/Doc_DCS_Lab/wiki/%D0%A1%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0-STM32CubeMX--Makefile-Eclipse-OpenOCD)
