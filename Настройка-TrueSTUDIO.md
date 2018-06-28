@@ -20,3 +20,8 @@ openFile
 -Dorg.eclipse.swt.internal.carbon.smallFonts
 -Dosgi.instance.area.default=@user.home/Atollic/TrueSTUDIO/STM32_workspace_9.0
 
+В
+C/C++ Build/Setting/Build Steps/Post-build step
+убрать .exe перед arm-atollic-eabi-objcopy
+
+
